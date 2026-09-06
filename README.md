@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 <h1>Yandex Go Patcher</h1>
 
 <p>Скрывает рекламу и навязчивые сервисы в приложении <a href="https://play.google.com/store/apps/details?id=ru.yandex.taxi">Яндекс Go</a></p>
@@ -15,7 +15,7 @@
 
 ### Требования:
 - Протестировано на Android 17
-- Протестировано на Яндекс Go 5.94.0
+- Протестировано на Яндекс Go 5.91.x – 5.94.x+
 - Фреймворк LSPosed
 
 ## For non-Russian users:
